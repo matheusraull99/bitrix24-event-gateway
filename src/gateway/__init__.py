@@ -7,10 +7,10 @@ __version__ = "1.0.0"
 
 __all__ = [
     "EVENTOS",
-    "EventoEnfileirado",
-    "Fila",
     "JANELA_DEDUPE",
     "MAX_TENTATIVAS",
+    "EventoEnfileirado",
+    "Fila",
     "Metricas",
     "TokenInvalido",
     "Worker",
